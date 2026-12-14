@@ -27,10 +27,10 @@
     "assets:preview": "node scripts/optimize-assets.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
-    "@fontsource-variable/golos-text": "5.3.0",
-    "@fontsource/prata": "5.3.0",
-    "astro": "7.4.7"
+    "@astrojs/sitemap": "3.7.7",
+    "@fontsource-variable/golos-text": "5.3.1",
+    "@fontsource/prata": "5.3.1",
+    "astro": "7.5.0"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
